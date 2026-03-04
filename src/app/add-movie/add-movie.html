@@ -1,0 +1,66 @@
+<div class="container mt-4">
+  <h2 class="mb-4">Ajouter un film</h2>
+
+  <div class="mb-3">
+    <label for="title" class="form-label">Titre</label>
+    <input
+      type="text"
+      id="title"
+      name="title"
+      class="form-control"
+      [(ngModel)]="movie.title"
+    />
+  </div>
+
+  <div class="mb-3">
+    <label for="director" class="form-label">Réalisateur</label>
+    <input
+      type="text"
+      id="realisateur"
+      name="realisateur"
+      class="form-control"
+      [(ngModel)]="movie.director"
+    />
+  </div>
+
+  <div class="mb-3">
+    <label for="releaseDate" class="form-label">Date de sortie</label>
+    <input
+      type="date"
+      id="sortdate"
+      name="sordate"
+      class="form-control"
+      [(ngModel)]="movie.releaseDate"
+    />
+  </div>
+
+  <div class="mb-3">
+    <label for="rate" class="form-label">Note</label>
+    <input
+      type="number"
+      id="note"
+      name="note"
+      class="form-control"
+      [(ngModel)]="movie.rate"
+    />
+  </div>
+
+  <div class="mb-3">
+    <label for="synopsis" class="form-label">Synopsis</label>
+    <textarea
+      id="synopsis"
+      name="synopsis"
+      rows="4"
+      class="form-control"
+      [(ngModel)]="movie.synopsis"
+    ></textarea>
+  </div>
+
+  <button
+    type="button"
+    class="btn btn-warning w-100"
+    (click)="addMovie()"
+  >
+    Ajouter
+  </button>
+</div>
